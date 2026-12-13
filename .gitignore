@@ -1,0 +1,9 @@
+# 评审截图、设计参考图（不随页面一起发布）
+*.png
+*.jpg
+*.jpeg
+*.psd
+风格样图/
+.DS_Store
+Thumbs.db
+.vscode/
