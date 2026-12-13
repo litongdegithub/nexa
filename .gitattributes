@@ -1,0 +1,2 @@
+# 页面按原样存储，不做换行转换，保证仓库里的 index.html 与线上文件逐字节一致
+index.html -text
