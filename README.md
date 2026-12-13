@@ -1,4 +1,4 @@
-# 守界 Vigil · 落地页
+# Nexa · 落地页
 
 个人专属服务器与住宅 IP 的单页落地页（纯 HTML + 内联 CSS/SVG，无外部依赖、无图片、无 JS 框架）。
 
@@ -8,12 +8,12 @@
 |---|---|
 | 正式页面（源在这里） | https://litongintl.com/nexa/ |
 | 源文件所在仓库 | `litongdegithub/website` → `nexa/index.html` |
-| 下载包（Release 附件） | https://github.com/litongdegithub/vigil/releases/latest |
+| 下载包（Release 附件） | https://github.com/litongdegithub/nexa/releases/latest |
 | 本仓库 | 已改为跳转页，仅保留旧链接可用 |
 
 ## 本仓库现状
 
-`index.html` 现在只是一个跳转页：访问 https://litongdegithub.github.io/vigil/ 会自动跳到
+`index.html` 现在只是一个跳转页：访问 https://litongdegithub.github.io/nexa/ 会自动跳到
 https://litongintl.com/nexa/ 。真实页面不在这里维护，改这个文件不会影响线上页面。
 
 ## 正式页面的更新流程
